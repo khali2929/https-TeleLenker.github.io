@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeleLenker | جامع ٹیکنالوجی حل</title>
+    <style>
+        /* بنیادی سیٹنگ */
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        /* رنگوں کا ہلکا امتزاج */
+        :root {
+            --primary: #2c7873; /* ہلکا سبز-نیلا */
+            --secondary: #6fb3b8; /* ہلکا نیلا */
+            --accent: #f5f5f5; /* آف وھائیٹ */
+            --text: #333333; /* گہرا سرمئی */
+        }
+
+        /* ہیڈر */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* مرکزی سیکشن */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* خدمات کے کارڈ */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+
+        .service-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--primary);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        /* طریقہ کار */
+        .process {
+            background: var(--accent);
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 150px;
+            margin: 0.5rem;
+            padding: 1rem;
+        }
+
+        .step-number {
+            background: var(--primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-weight: bold;
+        }
+
+        /* رابطہ */
+        .contact {
+            text-align: center;
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin: 2rem 0;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: var(--secondary);
+            transform: translateY(-2px);
+        }
+
+        /* فوٹر */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #333;
+            color: white;
+            margin-top: 3rem;
+        }
+
+        /* ریسپانسیو ڈیزائن */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            .process-steps { flex-direction: column; }
+            .contact-buttons { flex-direction: column; align-items: center; }
+            .btn { width: 80%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- ہیڈر -->
+    <header>
+        <h1>TeleLenker</h1>
+        <p>ہر قسم کے ٹیکنالوجی منصوبے کے لیے مکمل رہنمائی اور حل۔ AI سے لے کر آٹومیشن تک، ایک ہی جگہ۔</p>
+    </header>
+
+    <!-- مرکزی مواد -->
+    <div class="container">
+        <!-- تعارف -->
+        <section style="text-align: center; margin-bottom: 3rem;">
+            <h2 style="color: var(--primary);">آپ کا جامع ٹیکنالوجی پارٹنر</h2>
+            <p>ہم صرف کوڈر نہیں، آپ کے منصوبے کے آرکیٹیکٹ ہیں۔ آپ کا خیال بتائیں، ہم اسے عملی شکل دیں گے۔</p>
+        </section>
+
+        <!-- خدمات -->
+        <section>
+            <h2 style="text-align: center; color: var(--primary);">ہماری خدمات</h2>
+            <div class="services">
+                <div class="service-card">
+                    <h3>AI اور ڈیٹا تجزیہ</h3>
+                    <p>کرپٹو مارکیٹ کی مکمل AI رپورٹس، سوفٹ ویئر/ہارڈویئر ڈیٹا کا انٹیلیجنٹ تجزیہ، اور دنیا کی مختلف زبانوں میں AI ماڈلز۔</p>
+                </div>
+                <div class="service-card">
+                    <h3>مکمل آٹومیشن</h3>
+                    <p>واٹساپ اور سوشل میڈیا کے لیے خودکار سسٹم، کسی بھی مشینری کو ریموٹ کنٹرول، اور AI انٹیلی جنس کے ساتھ انٹیگریشن۔</p>
+                </div>
+                <div class="service-card">
+                    <h3>ٹیکنالوجی ڈویلپمنٹ</h3>
+                    <p>پروفیشنل ویب سائٹس، ہارڈویئر-سوفٹ ویئر انٹیگریشن، اور مکمل ٹیکنالوجی انفراسٹرکچر کی تعمیر۔</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- طریقہ کار -->
+        <section class="process">
+            <h2 style="text-align: center; color: var(--primary);">ہمارا طریقہ کار</h2>
+            <p style="text-align: center;">ہم آپ کے منصوبے کو کامیاب بنانے کے لیے ایک واضح اور سادہ عمل پر کاربند ہیں:</p>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>مشاورت</h3>
+                    <p>آپ کے منصوبے کی مفت ابتدائی تشخیص</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>رہنمائی</h3>
+                    <p>بہترین ٹیکنالوجی اور طریقہ کار کی تجویز</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>عمل درآمد</h3>
+                    <p>معیاری اور موثر حل کی تیاری</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>حمایت</h3>
+                    <p>مسلسل سپورٹ اور بہتری</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- رابطہ -->
+        <section class="contact">
+            <h2 style="color: var(--primary);">آئیے، آپ کے منصوبے پر بات کریں</h2>
+            <p>اپنے آئیڈیا کے بارے میں بتائیں، ہم آپ کو ایک عملی روڈ میپ پیش کریں گے۔</p>
+            
+            <div class="contact-buttons">
+                <a href="mailto:telelenker@gmail.com" class="btn">ای میل کریں</a>
+                <a href="https://wa.me/923152820296" class="btn">واٹس ایپ پر رابطہ کریں</a>
+            </div>
+            
+            <p style="margin-top: 2rem;">
+                <strong>براہ راست رابطہ:</strong><br>
+                ای میل: telelenker@gmail.com<br>
+                واٹس ایپ: 00923152820296
+            </p>
+        </section>
+    </div>
+
+    <!-- فوٹر -->
+    <footer>
+        <p>&copy; 2023 TeleLenker. تمام حقوق محفوظ ہیں۔</p>
+    </footer>
+</body>
+</html>
