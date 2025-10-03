@@ -3,247 +3,286 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TeleLenker | جامع ٹیکنالوجی حل</title>
+    <title>TeleLenker | AI & Technical Solutions Provider</title>
     <style>
-        /* بنیادی سیٹنگ */
+        :root {
+            --primary: #2563eb;
+            --secondary: #1e40af;
+            --accent: #f1f5f9;
+            --text: #1e293b;
+        }
+        
         body {
-            font-family: 'Segoe UI', system-ui, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            color: #333;
-            background-color: #f8f9fa;
+            color: var(--text);
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
             margin: 0;
             padding: 0;
-            max-width: 100%;
-            overflow-x: hidden;
         }
 
-        /* رنگوں کا ہلکا امتزاج */
-        :root {
-            --primary: #2c7873; /* ہلکا سبز-نیلا */
-            --secondary: #6fb3b8; /* ہلکا نیلا */
-            --accent: #f5f5f5; /* آف وھائیٹ */
-            --text: #333333; /* گہرا سرمئی */
-        }
-
-        /* ہیڈر */
-        header {
+        .tech-header {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             color: white;
+            padding: 3rem 1rem;
             text-align: center;
-            padding: 4rem 1rem;
         }
 
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        /* مرکزی سیکشن */
         .container {
-            max-width: 1000px;
+            max-width: 1200px;
             margin: 0 auto;
             padding: 2rem;
         }
 
-        /* خدمات کے کارڈ */
-        .services {
+        .product-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
             margin: 3rem 0;
         }
 
-        .service-card {
+        .product-card {
             background: white;
-            padding: 1.5rem;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-            border-top: 4px solid var(--primary);
-        }
-
-        .service-card h3 {
-            color: var(--primary);
-            margin-top: 0;
-        }
-
-        /* طریقہ کار */
-        .process {
-            background: var(--accent);
-            padding: 3rem 2rem;
-            border-radius: 10px;
-            margin: 2rem 0;
-        }
-
-        .process-steps {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-            text-align: center;
-            margin-top: 2rem;
-        }
-
-        .step {
-            flex: 1;
-            min-width: 150px;
-            margin: 0.5rem;
-            padding: 1rem;
-        }
-
-        .step-number {
-            background: var(--primary);
-            color: white;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1rem;
-            font-weight: bold;
-        }
-
-        /* رابطہ */
-        .contact {
-            text-align: center;
-            background: white;
-            padding: 3rem 2rem;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-            margin: 2rem 0;
-        }
-
-        .contact-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-top: 2rem;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 0.8rem 1.5rem;
-            background: var(--primary);
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
-
-        .btn:hover {
-            background: var(--secondary);
-            transform: translateY(-2px);
-        }
-
-        /* فوٹر */
-        footer {
-            text-align: center;
             padding: 2rem;
-            background: #333;
-            color: white;
-            margin-top: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid var(--primary);
+            transition: transform 0.3s ease;
         }
 
-        /* ریسپانسیو ڈیزائن */
-        @media (max-width: 768px) {
-            header h1 { font-size: 2rem; }
-            .process-steps { flex-direction: column; }
-            .contact-buttons { flex-direction: column; align-items: center; }
-            .btn { width: 80%; text-align: center; }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .tech-badge {
+            background: var(--primary);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        .generator-section {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin: 3rem 0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: var(--text);
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+
+        .generate-btn {
+            background: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .generate-btn:hover {
+            background: var(--secondary);
         }
     </style>
 </head>
 <body>
-    <!-- ہیڈر -->
-    <header>
-        <h1>TeleLenker</h1>
-        <p>ہر قسم کے ٹیکنالوجی منصوبے کے لیے مکمل رہنمائی اور حل۔ AI سے لے کر آٹومیشن تک، ایک ہی جگہ۔</p>
+    <!-- ٹیکنیکل ہیڈر -->
+    <header class="tech-header">
+        <h1>TeleLenker Technical Solutions</h1>
+        <p>AI-Driven Hardware & Software Integration | Custom Machine Learning Solutions</p>
     </header>
 
-    <!-- مرکزی مواد -->
     <div class="container">
-        <!-- تعارف -->
-        <section style="text-align: center; margin-bottom: 3rem;">
-            <h2 style="color: var(--primary);">آپ کا جامع ٹیکنالوجی پارٹنر</h2>
-            <p>ہم صرف کوڈر نہیں، آپ کے منصوبے کے آرکیٹیکٹ ہیں۔ آپ کا خیال بتائیں، ہم اسے عملی شکل دیں گے۔</p>
-        </section>
-
-        <!-- خدمات -->
+        <!-- ہمارے ٹیکنیکل پروڈکٹس -->
         <section>
-            <h2 style="text-align: center; color: var(--primary);">ہماری خدمات</h2>
-            <div class="services">
-                <div class="service-card">
-                    <h3>AI اور ڈیٹا تجزیہ</h3>
-                    <p>کرپٹو مارکیٹ کی مکمل AI رپورٹس، سوفٹ ویئر/ہارڈویئر ڈیٹا کا انٹیلیجنٹ تجزیہ، اور دنیا کی مختلف زبانوں میں AI ماڈلز۔</p>
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 3rem;">ہمارے ٹیکنیکل حل</h2>
+            
+            <div class="product-grid">
+                <!-- CCTV Solutions -->
+                <div class="product-card">
+                    <span class="tech-badge">CCTV & Networking</span>
+                    <h3>سی سی ٹی وی کیمرہ نیٹ ورک انٹیگریشن</h3>
+                    <p>مکمل سکیورٹی سسٹم ڈیزائن اینڈ امپلیمینٹیشن۔ IP کیمرہ نیٹ ورکنگ، ویڈیو اینالیٹکس، اور ریموٹ مانیٹرنگ سولیوشنز۔</p>
+                    <ul>
+                        <li>HD IP کیمرہ انٹیگریشن</li>
+                        <li>نیٹ ورک انفراسٹرکچر ڈیزائن</li>
+                        <li>ویڈیو اینالیٹکس اینڈ AI مانیٹرنگ</li>
+                    </ul>
                 </div>
-                <div class="service-card">
-                    <h3>مکمل آٹومیشن</h3>
-                    <p>واٹساپ اور سوشل میڈیا کے لیے خودکار سسٹم، کسی بھی مشینری کو ریموٹ کنٹرول، اور AI انٹیلی جنس کے ساتھ انٹیگریشن۔</p>
+
+                <!-- Machine Learning Camera -->
+                <div class="product-card">
+                    <span class="tech-badge">Computer Vision</span>
+                    <h3>مشین لرننگ کیمرہ سسٹمز</h3>
+                    <p>کسٹم AI ماڈلز فار رئیل ٹائم ویڈیو اینالیسس۔ آبجیکٹ ڈٹیکشن، فیس ریکگنیشن، اینڈ بیماری وائر اینالیٹکس۔</p>
+                    <ul>
+                        <li>کسٹم آبجیکٹ ڈٹیکشن ماڈلز</li>
+                        <li>رئیل ٹائم اینالیٹکس</li>
+                        <li>ایج ڈیوائسز آپٹیمائزیشن</li>
+                    </ul>
                 </div>
-                <div class="service-card">
-                    <h3>ٹیکنالوجی ڈویلپمنٹ</h3>
-                    <p>پروفیشنل ویب سائٹس، ہارڈویئر-سوفٹ ویئر انٹیگریشن، اور مکمل ٹیکنالوجی انفراسٹرکچر کی تعمیر۔</p>
+
+                <!-- GPS Solutions -->
+                <div class="product-card">
+                    <span class="tech-badge">GPS Technology</span>
+                    <h3>جی پی ایس ٹریگر سسٹمز</h3>
+                    <p>لوکیشن بیسڈ آٹومیشن اینڈ ٹریگرنگ۔ جیو فینسنگ، لوکیشن انٹیلی جنس، اینڈ سپیشل آٹومیشن۔</p>
+                    <ul>
+                        <li>جیو فینسنگ سولیوشنز</li>
+                        <li>لوکیشن بیسڈ ٹریگرنگ</li>
+                        <li>رئیل ٹائم لوکیشن ٹریکنگ</li>
+                    </ul>
+                </div>
+
+                <!-- IP Systems -->
+                <div class="product-card">
+                    <span class="tech-badge">IP Telephony</span>
+                    <h3>آئی پی پی اے بی ایکس اینڈ واکی ٹاکی</h3>
+                    <p>مکمل IP بیسڈ کمیونیکیشن سسٹمز۔ VoIP سولیوشنز، IP-PBX انسٹالیشن، اینڈ واکی ٹاکی سسٹمز۔</p>
+                    <ul>
+                        <li>IP-PBX سسٹم ڈپلائیمنٹ</li>
+                        <li>VoIP انٹیگریشن</li>
+                        <li>واکی ٹاکی نیٹ ورکنگ</li>
+                    </ul>
+                </div>
+
+                <!-- AI & Chatbots -->
+                <div class="product-card">
+                    <span class="tech-badge">AI Development</span>
+                    <h3ملٹی لینگویج AI ماڈلز اینڈ چیٹ بوٹس</h3>
+                    <p>کسٹم AI ماڈل ٹریننگ فار آل لینگویجز۔ انٹیلیجنٹ سرچ انجنز، چیٹ بوٹ ڈویلپمنٹ، اینڈ نیچرل لینگویج پروسیسنگ۔</p>
+                    <ul>
+                        <li>ملٹی لینگویج AI ماڈل ٹریننگ</li>
+                        <li>کسٹم سرچ انجن ڈویلپمنٹ</li>
+                        <li>انٹیلیجنٹ چیٹ بوٹس</li>
+                    </ul>
+                </div>
+
+                <!-- Hardware Integration -->
+                <div class="product-card">
+                    <span class="tech-badge">Hardware Solutions</span>
+                    <h3>ہارڈویئر انٹیگریشن سروسز</h3>
+                    <p>کمپلیکس ہارڈویئر اینڈ سوفٹ ویئر انٹیگریشن۔ IoT ڈیوائس مینیجمنٹ، سینسر نیٹ ورکنگ، اینڈ ایمبیڈڈ سسٹمز۔</p>
+                    <ul>
+                        <li>IoT ڈیوائس انٹیگریشن</li>
+                        <li>سینسر نیٹ ورک ڈپلائیمنٹ</li>
+                        <li>ایمبیڈڈ سسٹم ڈویلپمنٹ</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- طریقہ کار -->
-        <section class="process">
-            <h2 style="text-align: center; color: var(--primary);">ہمارا طریقہ کار</h2>
-            <p style="text-align: center;">ہم آپ کے منصوبے کو کامیاب بنانے کے لیے ایک واضح اور سادہ عمل پر کاربند ہیں:</p>
+        <!-- آٹومیٹک ویب سائٹ جنریٹر -->
+        <section class="generator-section">
+            <h2 style="color: var(--primary); text-align: center; margin-bottom: 2rem;">آٹومیٹک ویب سائٹ جنریٹر</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">اپنی ویب سائٹ کی تفصیلات درج کریں، ہم آٹومیٹک کوڈ جنریٹ کر کے آپ کو لنک بھیج دیں گے۔</p>
             
-            <div class="process-steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h3>مشاورت</h3>
-                    <p>آپ کے منصوبے کی مفت ابتدائی تشخیص</p>
+            <form id="websiteGenerator">
+                <div class="form-group">
+                    <label for="userEmail">آپ کا ای میل ایڈریس</label>
+                    <input type="email" id="userEmail" required placeholder="example@gmail.com">
                 </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h3>رہنمائی</h3>
-                    <p>بہترین ٹیکنالوجی اور طریقہ کار کی تجویز</p>
+
+                <div class="form-group">
+                    <label for="siteTitle">ویب سائٹ کا عنوان</label>
+                    <input type="text" id="siteTitle" required placeholder="مثلاً: میری کمپنی کا نام">
                 </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h3>عمل درآمد</h3>
-                    <p>معیاری اور موثر حل کی تیاری</p>
+
+                <div class="form-group">
+                    <label for="siteDescription">ویب سائٹ کی تفصیل</label>
+                    <textarea id="siteDescription" rows="4" required placeholder="اپنی ویب سائٹ کے بارے میں مختصر تفصیل"></textarea>
                 </div>
-                <div class="step">
-                    <div class="step-number">4</div>
-                    <h3>حمایت</h3>
-                    <p>مسلسل سپورٹ اور بہتری</p>
+
+                <div class="form-group">
+                    <label for="siteType">ویب سائٹ کی قسم</label>
+                    <select id="siteType" required>
+                        <option value="">منتخب کریں</option>
+                        <option value="business">بزنس / کمپنی</option>
+                        <option value="portfolio">پورٹ فولیو</option>
+                        <option value="ecommerce">ای کامرس</option>
+                        <option value="blog">بلاگ</option>
+                        <option value="personal">ذاتی ویب سائٹ</option>
+                    </select>
                 </div>
+
+                <div class="form-group">
+                    <label for="colorScheme">رنگ کا انتخاب</label>
+                    <select id="colorScheme">
+                        <option value="blue">نیلا</option>
+                        <option value="green">سبز</option>
+                        <option value="purple">ارغوانی</option>
+                        <option value="red">سرخ</option>
+                        <option value="teal">ٹیل</option>
+                    </select>
+                </div>
+
+                <div style="text-align: center;">
+                    <button type="submit" class="generate-btn">ویب سائٹ جنریٹ کریں</button>
+                </div>
+            </form>
+
+            <div id="generatorMessage" style="display: none; text-align: center; margin-top: 2rem; padding: 1rem; background: #d1fae5; border-radius: 8px;">
+                <p>آپ کی ویب سائٹ جنریٹ ہو رہی ہے۔ چند منٹوں میں آپ کے ای میل پر لنک بھیج دیا جائے گا۔</p>
             </div>
         </section>
 
         <!-- رابطہ -->
-        <section class="contact">
-            <h2 style="color: var(--primary);">آئیے، آپ کے منصوبے پر بات کریں</h2>
-            <p>اپنے آئیڈیا کے بارے میں بتائیں، ہم آپ کو ایک عملی روڈ میپ پیش کریں گے۔</p>
-            
-            <div class="contact-buttons">
-                <a href="mailto:telelenker@gmail.com" class="btn">ای میل کریں</a>
-                <a href="https://wa.me/923152820296" class="btn">واٹس ایپ پر رابطہ کریں</a>
+        <section style="text-align: center; margin-top: 3rem;">
+            <h3 style="color: var(--primary);">ٹیکنیکل سپورٹ اینڈ کنسلٹیشن</h3>
+            <p>کسی بھی ٹیکنیکل پراجیکٹ کے لیے ہم سے رابطہ کریں</p>
+            <div style="margin: 2rem 0;">
+                <a href="mailto:telelenker@gmail.com" style="background: var(--primary); color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 8px; margin: 0 1rem;">ای میل کریں</a>
+                <a href="https://wa.me/923152820296" style="background: #25D366; color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 8px; margin: 0 1rem;">واٹس ایپ</a>
             </div>
-            
-            <p style="margin-top: 2rem;">
-                <strong>براہ راست رابطہ:</strong><br>
-                ای میل: telelenker@gmail.com<br>
-                واٹس ایپ: 00923152820296
-            </p>
         </section>
     </div>
 
-    <!-- فوٹر -->
-    <footer>
-        <p>&copy; 2023 TeleLenker. تمام حقوق محفوظ ہیں۔</p>
-    </footer>
+    <script>
+        // ویب سائٹ جنریٹر کا بنیادی فنکشن
+        document.getElementById('websiteGenerator').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const userEmail = document.getElementById('userEmail').value;
+            const siteTitle = document.getElementById('siteTitle').value;
+            
+            // میسج دکھائیں
+            document.getElementById('generatorMessage').style.display = 'block';
+            
+            // یہاں آپ اصل کوڈ جنریشن کا منطقہ شامل کر سکتے ہیں
+            // فی الحال صرف ایک کنفرمیشن میسج دکھا رہے ہیں
+            
+            setTimeout(() => {
+                alert(`آپ کی ویب سائٹ کی درخواست موصول ہو گئی ہے۔\nعنوان: ${siteTitle}\nلنک جلد آپ کے ای میل پر بھیج دیا جائے گا: ${userEmail}`);
+            }, 1000);
+        });
+    </script>
 </body>
 </html>
