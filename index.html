@@ -1,288 +1,57 @@
 <!DOCTYPE html>
-<html lang="ur" dir="rtl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TeleLenker | AI & Technical Solutions Provider</title>
+    <title>TeleLenker | Innovative Software & AI Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        :root {
-            --primary: #2563eb;
-            --secondary: #1e40af;
-            --accent: #f1f5f9;
-            --text: #1e293b;
-        }
-        
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: var(--text);
-            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-            margin: 0;
-            padding: 0;
-        }
-
-        .tech-header {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-            padding: 3rem 1rem;
-            text-align: center;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 2rem;
-        }
-
-        .product-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-            margin: 3rem 0;
-        }
-
-        .product-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            border-left: 4px solid var(--primary);
-            transition: transform 0.3s ease;
-        }
-
-        .product-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .tech-badge {
-            background: var(--primary);
-            color: white;
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            margin-right: 0.5rem;
-            display: inline-block;
-            margin-bottom: 0.5rem;
-        }
-
-        .generator-section {
-            background: white;
-            padding: 3rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            margin: 3rem 0;
-        }
-
-        .form-group {
-            margin-bottom: 1.5rem;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 0.5rem;
-            font-weight: bold;
-            color: var(--text);
-        }
-
-        .form-group input, .form-group textarea, .form-group select {
-            width: 100%;
-            padding: 0.8rem;
-            border: 2px solid #e2e8f0;
-            border-radius: 8px;
-            font-size: 1rem;
-        }
-
-        .form-group input:focus, .form-group textarea:focus {
-            border-color: var(--primary);
-            outline: none;
-        }
-
-        .generate-btn {
-            background: var(--primary);
-            color: white;
-            padding: 1rem 2rem;
-            border: none;
-            border-radius: 8px;
-            font-size: 1.1rem;
-            cursor: pointer;
-            transition: background 0.3s ease;
-        }
-
-        .generate-btn:hover {
-            background: var(--secondary);
-        }
+        body { background-color: #0b0e11; color: #eaeaeb; }
+        .binance-gold { color: #f3ba2f; }
+        .bg-binance { background-color: #1e2329; }
     </style>
 </head>
-<body>
-    <!-- ٹیکنیکل ہیڈر -->
-    <header class="tech-header">
-        <h1>TeleLenker Technical Solutions</h1>
-        <p>AI-Driven Hardware & Software Integration | Custom Machine Learning Solutions</p>
+<body class="antialiased">
+    <nav class="p-6 border-b border-gray-800">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-bold binance-gold">TeleLenker</h1>
+            <div class="space-x-6">
+                <a href="#services" class="hover:binance-gold">Services</a>
+                <a href="#contact" class="hover:binance-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-20 text-center">
+        <h2 class="text-5xl font-extrabold mb-4">Smart Solutions for <span class="binance-gold">Modern Business</span></h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">We specialize in AI-driven automation, Flutter mobile apps, and secure software development for global clients.</p>
     </header>
 
-    <div class="container">
-        <!-- ہمارے ٹیکنیکل پروڈکٹس -->
-        <section>
-            <h2 style="text-align: center; color: var(--primary); margin-bottom: 3rem;">ہمارے ٹیکنیکل حل</h2>
-            
-            <div class="product-grid">
-                <!-- CCTV Solutions -->
-                <div class="product-card">
-                    <span class="tech-badge">CCTV & Networking</span>
-                    <h3>سی سی ٹی وی کیمرہ نیٹ ورک انٹیگریشن</h3>
-                    <p>مکمل سکیورٹی سسٹم ڈیزائن اینڈ امپلیمینٹیشن۔ IP کیمرہ نیٹ ورکنگ، ویڈیو اینالیٹکس، اور ریموٹ مانیٹرنگ سولیوشنز۔</p>
-                    <ul>
-                        <li>HD IP کیمرہ انٹیگریشن</li>
-                        <li>نیٹ ورک انفراسٹرکچر ڈیزائن</li>
-                        <li>ویڈیو اینالیٹکس اینڈ AI مانیٹرنگ</li>
-                    </ul>
+    <section id="services" class="py-16 bg-binance">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 border border-gray-700 rounded-xl hover:border-yellow-500 transition">
+                    <h3 class="text-xl font-bold mb-3 binance-gold">Mobile App Dev</h3>
+                    <p class="text-gray-400 text-sm">High-performance Flutter & Android Studio applications built for scalability.</p>
                 </div>
-
-                <!-- Machine Learning Camera -->
-                <div class="product-card">
-                    <span class="tech-badge">Computer Vision</span>
-                    <h3>مشین لرننگ کیمرہ سسٹمز</h3>
-                    <p>کسٹم AI ماڈلز فار رئیل ٹائم ویڈیو اینالیسس۔ آبجیکٹ ڈٹیکشن، فیس ریکگنیشن، اینڈ بیماری وائر اینالیٹکس۔</p>
-                    <ul>
-                        <li>کسٹم آبجیکٹ ڈٹیکشن ماڈلز</li>
-                        <li>رئیل ٹائم اینالیٹکس</li>
-                        <li>ایج ڈیوائسز آپٹیمائزیشن</li>
-                    </ul>
+                <div class="p-8 border border-gray-700 rounded-xl hover:border-yellow-500 transition">
+                    <h3 class="text-xl font-bold mb-3 binance-gold">AI & Machine Learning</h3>
+                    <p class="text-gray-400 text-sm">Custom CV models, license plate recognition, and smart automation bots.</p>
                 </div>
-
-                <!-- GPS Solutions -->
-                <div class="product-card">
-                    <span class="tech-badge">GPS Technology</span>
-                    <h3>جی پی ایس ٹریگر سسٹمز</h3>
-                    <p>لوکیشن بیسڈ آٹومیشن اینڈ ٹریگرنگ۔ جیو فینسنگ، لوکیشن انٹیلی جنس، اینڈ سپیشل آٹومیشن۔</p>
-                    <ul>
-                        <li>جیو فینسنگ سولیوشنز</li>
-                        <li>لوکیشن بیسڈ ٹریگرنگ</li>
-                        <li>رئیل ٹائم لوکیشن ٹریکنگ</li>
-                    </ul>
-                </div>
-
-                <!-- IP Systems -->
-                <div class="product-card">
-                    <span class="tech-badge">IP Telephony</span>
-                    <h3>آئی پی پی اے بی ایکس اینڈ واکی ٹاکی</h3>
-                    <p>مکمل IP بیسڈ کمیونیکیشن سسٹمز۔ VoIP سولیوشنز، IP-PBX انسٹالیشن، اینڈ واکی ٹاکی سسٹمز۔</p>
-                    <ul>
-                        <li>IP-PBX سسٹم ڈپلائیمنٹ</li>
-                        <li>VoIP انٹیگریشن</li>
-                        <li>واکی ٹاکی نیٹ ورکنگ</li>
-                    </ul>
-                </div>
-
-                <!-- AI & Chatbots -->
-                <div class="product-card">
-                    <span class="tech-badge">AI Development</span>
-                    <h3ملٹی لینگویج AI ماڈلز اینڈ چیٹ بوٹس</h3>
-                    <p>کسٹم AI ماڈل ٹریننگ فار آل لینگویجز۔ انٹیلیجنٹ سرچ انجنز، چیٹ بوٹ ڈویلپمنٹ، اینڈ نیچرل لینگویج پروسیسنگ۔</p>
-                    <ul>
-                        <li>ملٹی لینگویج AI ماڈل ٹریننگ</li>
-                        <li>کسٹم سرچ انجن ڈویلپمنٹ</li>
-                        <li>انٹیلیجنٹ چیٹ بوٹس</li>
-                    </ul>
-                </div>
-
-                <!-- Hardware Integration -->
-                <div class="product-card">
-                    <span class="tech-badge">Hardware Solutions</span>
-                    <h3>ہارڈویئر انٹیگریشن سروسز</h3>
-                    <p>کمپلیکس ہارڈویئر اینڈ سوفٹ ویئر انٹیگریشن۔ IoT ڈیوائس مینیجمنٹ، سینسر نیٹ ورکنگ، اینڈ ایمبیڈڈ سسٹمز۔</p>
-                    <ul>
-                        <li>IoT ڈیوائس انٹیگریشن</li>
-                        <li>سینسر نیٹ ورک ڈپلائیمنٹ</li>
-                        <li>ایمبیڈڈ سسٹم ڈویلپمنٹ</li>
-                    </ul>
+                <div class="p-8 border border-gray-700 rounded-xl hover:border-yellow-500 transition">
+                    <h3 class="text-xl font-bold mb-3 binance-gold">Custom Dashboards</h3>
+                    <p class="text-gray-400 text-sm">Bespoke payment integration and secure backend systems for organizations.</p>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- آٹومیٹک ویب سائٹ جنریٹر -->
-        <section class="generator-section">
-            <h2 style="color: var(--primary); text-align: center; margin-bottom: 2rem;">آٹومیٹک ویب سائٹ جنریٹر</h2>
-            <p style="text-align: center; margin-bottom: 2rem;">اپنی ویب سائٹ کی تفصیلات درج کریں، ہم آٹومیٹک کوڈ جنریٹ کر کے آپ کو لنک بھیج دیں گے۔</p>
-            
-            <form id="websiteGenerator">
-                <div class="form-group">
-                    <label for="userEmail">آپ کا ای میل ایڈریس</label>
-                    <input type="email" id="userEmail" required placeholder="example@gmail.com">
-                </div>
-
-                <div class="form-group">
-                    <label for="siteTitle">ویب سائٹ کا عنوان</label>
-                    <input type="text" id="siteTitle" required placeholder="مثلاً: میری کمپنی کا نام">
-                </div>
-
-                <div class="form-group">
-                    <label for="siteDescription">ویب سائٹ کی تفصیل</label>
-                    <textarea id="siteDescription" rows="4" required placeholder="اپنی ویب سائٹ کے بارے میں مختصر تفصیل"></textarea>
-                </div>
-
-                <div class="form-group">
-                    <label for="siteType">ویب سائٹ کی قسم</label>
-                    <select id="siteType" required>
-                        <option value="">منتخب کریں</option>
-                        <option value="business">بزنس / کمپنی</option>
-                        <option value="portfolio">پورٹ فولیو</option>
-                        <option value="ecommerce">ای کامرس</option>
-                        <option value="blog">بلاگ</option>
-                        <option value="personal">ذاتی ویب سائٹ</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="colorScheme">رنگ کا انتخاب</label>
-                    <select id="colorScheme">
-                        <option value="blue">نیلا</option>
-                        <option value="green">سبز</option>
-                        <option value="purple">ارغوانی</option>
-                        <option value="red">سرخ</option>
-                        <option value="teal">ٹیل</option>
-                    </select>
-                </div>
-
-                <div style="text-align: center;">
-                    <button type="submit" class="generate-btn">ویب سائٹ جنریٹ کریں</button>
-                </div>
-            </form>
-
-            <div id="generatorMessage" style="display: none; text-align: center; margin-top: 2rem; padding: 1rem; background: #d1fae5; border-radius: 8px;">
-                <p>آپ کی ویب سائٹ جنریٹ ہو رہی ہے۔ چند منٹوں میں آپ کے ای میل پر لنک بھیج دیا جائے گا۔</p>
-            </div>
-        </section>
-
-        <!-- رابطہ -->
-        <section style="text-align: center; margin-top: 3rem;">
-            <h3 style="color: var(--primary);">ٹیکنیکل سپورٹ اینڈ کنسلٹیشن</h3>
-            <p>کسی بھی ٹیکنیکل پراجیکٹ کے لیے ہم سے رابطہ کریں</p>
-            <div style="margin: 2rem 0;">
-                <a href="mailto:telelenker@gmail.com" style="background: var(--primary); color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 8px; margin: 0 1rem;">ای میل کریں</a>
-                <a href="https://wa.me/923152820296" style="background: #25D366; color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 8px; margin: 0 1rem;">واٹس ایپ</a>
-            </div>
-        </section>
-    </div>
-
-    <script>
-        // ویب سائٹ جنریٹر کا بنیادی فنکشن
-        document.getElementById('websiteGenerator').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const userEmail = document.getElementById('userEmail').value;
-            const siteTitle = document.getElementById('siteTitle').value;
-            
-            // میسج دکھائیں
-            document.getElementById('generatorMessage').style.display = 'block';
-            
-            // یہاں آپ اصل کوڈ جنریشن کا منطقہ شامل کر سکتے ہیں
-            // فی الحال صرف ایک کنفرمیشن میسج دکھا رہے ہیں
-            
-            setTimeout(() => {
-                alert(`آپ کی ویب سائٹ کی درخواست موصول ہو گئی ہے۔\nعنوان: ${siteTitle}\nلنک جلد آپ کے ای میل پر بھیج دیا جائے گا: ${userEmail}`);
-            }, 1000);
-        });
-    </script>
+    <section id="contact" class="py-20">
+        <div class="text-center">
+            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+            <p class="text-gray-400">Email: admin@telelenker.com</p>
+            <p class="text-gray-300 mt-4 text-xs">© 2026 TeleLenker Software Solutions | Registered Independent Developer</p>
+        </div>
+    </section>
 </body>
 </html>
